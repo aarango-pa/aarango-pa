@@ -14,7 +14,7 @@ I design **PCBs**, build **embedded systems**, and work on **control engineering
 | Project | Description |
 |---|---|
 | [**TCLab ICARO**](https://github.com/aarango-pa/tclab-icaro) | Arduino shield for temperature control & system identification — designed in KiCad, manufactured at JLCPCB (20 boards) |
-
+| [**ESP32 Expansion Case**](https://github.com/aarango-pa/esp32-expansion-case) | 3D-printed enclosure with hinged lid for an ESP32 expansion board — designed in Fusion 360 |
 ### Other projects
 - **DC Motor Control** — system identification and controller design with ESP32 data acquisition
 - **Ball and Beam** — servo-driven ball and beam control system
