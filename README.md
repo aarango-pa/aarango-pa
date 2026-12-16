@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Alejandro Arango 👋
 
-<!--
-**aarango-pa/aarango-pa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student at **Politécnico Colombiano Jaime Isaza Cadavid** (Medellín, Colombia).  
+I design **PCBs**, build **embedded systems**, and work on **control engineering** and **robotics** projects.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- **PCB design:** KiCad (schematic, layout, Gerbers) · learning Altium Designer
+- **Embedded:** ESP32, Arduino, C/C++, MicroPython
+- **Control:** system identification, PID, digital control (Scilab/Xcos)
+- **Robotics:** ROS 2, differential robots, 3R manipulators
+- **Other:** Python (Tkinter), 3D printing (Fusion 360, Cura), CNC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+| Project | Description |
+|---|---|
+| **TCLab PCB** | Temperature Control Lab board designed from scratch in KiCad, driven by Arduino Uno |
+| **ZETECH Shield** | ESP32-based PCB shield for automated blind/curtain control with IoT |
+| **DC Motor Control** | System identification and controller design with ESP32 data acquisition |
+| **Ball and Beam** | Servo-driven ball and beam control system |
+| **3R Manipulator** | Robotic arm simulation and control with ROS 2 |
+
+## 📚 Currently learning
+- PCB Design for Manufacturability & Test (Coursera)
+- Altium Designer – Altium Student Lab
+
+## 📫 Contact
+- LinkedIn: *(coming soon)*
